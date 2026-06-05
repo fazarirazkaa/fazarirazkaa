@@ -48,9 +48,9 @@ I'm a Data Science & AI enthusiast from Bandung, Indonesia 🇮🇩 — passiona
 
 | Project | Description | Stack |
 |---|---|---|
-| 🔗 [Project Name 1](https://github.com/fazarirazkaa/BreastCancerClassification.git) | Breast Cancer Classification | Python, PyTorch |
-| 🔗 [Project Name 2](https://github.com/fazarirazkaa/New-York-City-Taxi-Fare-Prediction.git) | Taxi Fare Predictions in New York City | Pyspark, Pandas |
-| 🔗 [Project Name 3](https://github.com/fazarirazkaa/Amazon-Review-Sentiment-Analysis.git) | Brief description of what it does | scikit-learn, HuggingFace Transformers |
+| 🔗 [Breast Cancer Classification](https://github.com/fazarirazkaa/BreastCancerClassification.git) | Breast Cancer Classification | Python, PyTorch |
+| 🔗 [Taxi Fare Predictions in New York City](https://github.com/fazarirazkaa/New-York-City-Taxi-Fare-Prediction.git) | Taxi Fare Predictions in New York City | Pyspark, Pandas |
+| 🔗 [Amazon Reviews Sentiment Analysis](https://github.com/fazarirazkaa/Amazon-Review-Sentiment-Analysis.git) | description  | scikit-learn, HuggingFace Transformers |
 
 ---
 
@@ -62,8 +62,9 @@ I'm a Data Science & AI enthusiast from Bandung, Indonesia 🇮🇩 — passiona
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fazarirazkaa&theme=default&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com/?user=fazarirazkaa&theme=default&hide_border=true"/>
 </p>
+
 
 ---
 
