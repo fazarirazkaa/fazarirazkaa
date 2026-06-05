@@ -50,7 +50,7 @@ I'm a Data Science & AI enthusiast from Bandung, Indonesia 🇮🇩 — passiona
 |---|---|---|
 | 🔗 [Breast Cancer Classification](https://github.com/fazarirazkaa/BreastCancerClassification.git) | Breast Cancer Classification | Python, PyTorch |
 | 🔗 [Taxi Fare Predictions in New York City](https://github.com/fazarirazkaa/New-York-City-Taxi-Fare-Prediction.git) | Taxi Fare Predictions in New York City | Pyspark, Pandas |
-| 🔗 [Amazon Reviews Sentiment Analysis](https://github.com/fazarirazkaa/Amazon-Review-Sentiment-Analysis.git) | description  | scikit-learn, HuggingFace Transformers |
+| 🔗 [Amazon Reviews Sentiment Analysis](https://github.com/fazarirazkaa/Amazon-Review-Sentiment-Analysis.git) | Sentiment Analysis of Amazon Reviews for Sports & Music Categories | scikit-learn, HuggingFace Transformers |
 
 ---
 
