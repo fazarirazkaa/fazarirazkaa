@@ -1,16 +1,55 @@
-# Hi there, I'm Fazari Razka Davira 👋
+# Hi, I'm Fazari 👋
 
-I'm a Data Science & AI enthusiast from Bandung, Indonesia 🇮🇩 — passionate about turning data into meaningful insights and building intelligent systems.
+**AI Engineer & Data Scientist** · Deep learning for medical imaging · Explainable AI
+
+🎓 Informatics @ Telkom University · 📍 Bandung, Indonesia
+🟢 Open to AI/ML, Data Science internships and full-time roles
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/fazarirazkaa)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fazari.razka50@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/fazari.razka)
 
 ---
 
-## 🧠 About Me
+## 🧠 About
 
-- 🔭 Currently working on machine learning projects and AI experiments
-- 🌱 Currently learning deep learning, NLP, and MLOps
-- 💬 Ask me about Python, data analysis, or anything ML/AI related
-- 📫 Reach me at: **[fazari.razka50@gmail.com]**
-- ⚡ Fun fact: I think in data and dream in models
+- 🔬 Undergraduate thesis: **explainable brain tumor MRI classification** with a Convolutional Vision Transformer (CvT-21) and Integrated Gradients
+- 🏥 Research on **breast cancer ultrasound classification** (CNN backbones, Grad-CAM, radiomics) at HUMIC
+- 🤖 Built a **multi-agent LLM copilot** for requirements documentation (BRS/SRS) during my Telkomsel project
+- 🌱 Currently learning: MLOps and deploying models as services
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Brain Tumor MRI Classification (CvT-21 + XAI)**](https://github.com/fazarirazkaa/brain-tumor-mri-cvt-xai) | Undergraduate thesis. Compares CvT-21 against ResNet-50, EfficientNet-B0 and ViT-B/16 on 7,200 MRI scans (4 classes): **98.06% accuracy, 0.9985 macro ROC-AUC**. Integrated Gradients overlays check that predictions focus on lesions. <!-- TODO: verify these numbers come from the final leak-free split before publishing --> | PyTorch, HF Transformers, Captum |
+| [**Breast Cancer Ultrasound Classification**](https://github.com/fazarirazkaa/BreastCancerClassification) | DenseNet121 vs Xception on merged BUSI + Mendeley data (benign / malignant / normal), with median blur + CLAHE preprocessing and Grad-CAM. <!-- TODO: add accuracy / weighted F1 here once added to the repo README --> | PyTorch, timm, OpenCV |
+| [**F1 Tyre Strategy Optimizer**](https://github.com/fazarirazkaa/f1-tyre-strategy-optimizer) | Fuel-corrected tyre degradation model and 1-stop vs 2-stop pit simulator for 5 races of the 2024 season. **0.447 s MAE** under 5-fold leave-one-race-out CV (9.8% better than baseline), served as a 5-tab Streamlit dashboard. | FastF1, scikit-learn, Streamlit, Plotly |
+| [**BRD-Agent**](https://github.com/VeironVaya/brd_agent_v2) | Team project: a chat-based tool that guides users through a 26-question Business Requirement Document, with a dependency rules engine, sharing, and PDF/DOCX export. Powered by LiteLLM (Groq / Gemini). | FastAPI, PostgreSQL, React, Docker |
+| [**NYC Taxi Fare Prediction**](https://github.com/fazarirazkaa/New-York-City-Taxi-Fare-Prediction) | Distributed regression on ~10.6M trips (5.7 GB raw). Tuned Gradient Boosted Trees reach **RMSE 3.32, R² 0.875**. | PySpark MLlib |
+| [**Amazon Reviews Sentiment Analysis**](https://github.com/fazarirazkaa/Amazon-Review-Sentiment-Analysis) | 3-class sentiment on 5.68 GB of Music & Sports reviews. Fine-tuned DistilBERT (~0.92 F1) vs TF-IDF + Logistic Regression baseline (~0.87). | PySpark, PyTorch, DistilBERT |
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Conditional GAN on Fashion-MNIST**](https://github.com/fazarirazkaa/cGAN_Fashion-MNIST) | Team project (team lead). Compares embedding-concat vs one-hot-concat conditioning; Fashion-FID 3.63 vs 3.36; Gradio web demo. | PyTorch, Gradio |
+| [**Insurance Claim Forecasting (MCF ITB 2026)**](https://github.com/fazarirazkaa/Data-Science-Competition-MCF-ITB-2026) | Monthly claim frequency, severity and total-claim forecasting for AXA Financial Indonesia, with lag/rolling features and time-series CV. | scikit-learn, pandas |
+
+</details>
+
+---
+
+## 🧪 Research & Experience
+
+- **HUMIC**: breast cancer ultrasound classification using ResNet and DenseNet variants (TensorFlow and PyTorch), Grad-CAM, and a radiomics + LightGBM pipeline.
+- **Telkomsel**: Agentic AI Operations Framework, a LangGraph-based multi-agent copilot for the software lifecycle (requirement extraction, ambiguity checks, human-in-the-loop clarification, BRS/SRS drafting).
+<!-- TODO: add roles and dates for HUMIC and Telkomsel, plus the paper title/venue if published or accepted -->
 
 ---
 
@@ -24,58 +63,30 @@ I'm a Data Science & AI enthusiast from Bandung, Indonesia 🇮🇩 — passiona
 
 **Machine Learning & AI**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
-**Data & Visualization**
+**Data & Big Data**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+
+**Apps & Tools**
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
-
 ---
 
-## 🚀 Featured Projects
+## 📫 Let's Connect
 
-| Project | Description | Stack |
-|---|---|---|
-| 🔗 [Breast Cancer Classification](https://github.com/fazarirazkaa/BreastCancerClassification.git) | Breast Cancer Classification | Python, PyTorch |
-| 🔗 [Taxi Fare Predictions in New York City](https://github.com/fazarirazkaa/New-York-City-Taxi-Fare-Prediction.git) | Taxi Fare Predictions in New York City | Pyspark, Pandas |
-| 🔗 [Amazon Reviews Sentiment Analysis](https://github.com/fazarirazkaa/Amazon-Review-Sentiment-Analysis.git) | Sentiment Analysis of Amazon Reviews for Sports & Music Categories | scikit-learn, HuggingFace Transformers |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fazarirazkaa&show_icons=true&theme=default&hide_border=true&count_private=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fazarirazkaa&layout=compact&theme=default&hide_border=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=fazarirazkaa&theme=default&hide_border=true"/>
-</p>
-
-
----
-
-## 🌐 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/fazarirazkaa)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/fazari.razka)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fazari.razka50@gmail.com)
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fazarirazkaa&style=flat-square&color=grey" alt="profile views"/>
-</p>
+I'm happy to talk about medical imaging, explainable AI, or data science projects. Reach me on [LinkedIn](https://linkedin.com/in/fazarirazkaa) or at [fazari.razka50@gmail.com](mailto:fazari.razka50@gmail.com).
