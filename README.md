@@ -73,11 +73,13 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,r,mysql,pytorch,tensorflow,sklearn,pandas,numpy,fastapi,docker,git&perline=11" alt="Skills"/>
+  <img src="https://skillicons.dev/icons?i=py,r,mysql,pytorch,tensorflow,sklearn,fastapi,docker,git&perline=11" alt="Skills"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
@@ -94,12 +96,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fazarirazkaa/fazarirazkaa/output/github-snake-dark.svg">
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/fazarirazkaa/fazarirazkaa/output/github-snake.svg">
   </picture>
-</p>
-
-## 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fazarirazkaa&theme=github-compact&hide_border=true&bg_color=00000000" alt="Activity graph"/>
 </p>
 
 ---
