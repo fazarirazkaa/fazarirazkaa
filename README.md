@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  🎓 Informatics @ Telkom University (graduating Feb 2027) · 📍 Bandung, Indonesia<br>
+  🎓 Informatics @ Telkom University · 📍 Bandung, Indonesia<br>
   🟢 Open to AI / Data Science internships and full-time roles
 </p>
 
